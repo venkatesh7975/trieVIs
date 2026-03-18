@@ -1,0 +1,118 @@
+:root {
+  /* Premium Dark Theme Colors */
+  --bg-primary: #0a0a0c;
+  --bg-secondary: #13141a;
+  --bg-glass: rgba(19, 20, 26, 0.6);
+  --border-glass: rgba(255, 255, 255, 0.08);
+  
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  
+  /* Trie Visualizer Specific Colors */
+  --color-traversal: #10b981; /* Green */
+  --color-recursion: #3b82f6; /* Blue */
+  --color-deleting: #ef4444; /* Red */
+  --color-backtracking: #f59e0b; /* Yellow */
+  --color-inactive: #3f3f46; /* Gray */
+  --color-edge: rgba(255, 255, 255, 0.2);
+
+  /* Utilities */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  
+  /* Font Families */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.08), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(16, 185, 129, 0.05), transparent 25%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Glass panel utility */
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-inactive);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Typography styles */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+code, pre {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+/* Resize Handle Styling */
+.ResizeHandleOuter {
+  flex: 0 0 24px;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: col-resize;
+  transition: all 0.2s ease;
+}
+
+.ResizeHandleInner {
+  width: 4px;
+  height: 50%;
+  border-radius: var(--radius-sm);
+  background: var(--color-inactive);
+  transition: all 0.2s ease;
+}
+
+.ResizeHandleOuter:hover .ResizeHandleInner,
+.ResizeHandleOuter[data-resize-handle-state="drag"] .ResizeHandleInner {
+  background: var(--color-recursion);
+  width: 6px;
+  height: 60%;
+}

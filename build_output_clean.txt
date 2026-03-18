@@ -1,0 +1,539 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (:String  
+  ) [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+> Build error occurred
+Error: Turbopack build 
+failed with 4 errors:
+./src/app/page.js:3:1
+Export PanelGroup doesn't 
+exist in target module
+[0m [90m 1 |[39m 
+[32m'use 
+client'[39m[33m;[39m
+ [90m 2 |[39m 
+[36mimport[39m 
+[33mReact[39m[33m,[39m { 
+useState[33m,[39m 
+useEffect[33m,[39m 
+useRef[33m,[39m 
+useCallback } [36mfrom[39m 
+[32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 
+|[39m [36mimport[39m { 
+[33mPanel[39m[33m,[39m [
+33mPanelGroup[39m[33m,[39m
+ [33mPanelResizeHandle[39m 
+} [36mfrom[39m [32m'react-
+resizable-panels'[39m[33m;
+[39m
+ [90m   |[39m [31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m
+ [90m 4 |[39m 
+[36mimport[39m { 
+buildTrie[33m,[39m generate
+DeletionFrames[33m,[39m gen
+erateSearchFrames[33m,[39m 
+generateInsertFrames } 
+[36mfrom[39m [32m'@/lib/tr
+ieLogic'[39m[33m;[39m
+ [90m 5 |[39m 
+[36mimport[39m 
+[33mTrieVisualizer[39m 
+[36mfrom[39m [32m'@/compon
+ents/TrieVisualizer'[39m[33
+m;[39m
+ [90m 6 |[39m 
+[36mimport[39m 
+[33mCallStack[39m 
+[36mfrom[39m [32m'@/compon
+ents/CallStack'[39m[33m;[3
+9m[0m
+
+The export PanelGroup was 
+not found in module [project]
+/node_modules/react-resizable
+-panels/dist/react-resizable-
+panels.js [app-client] 
+(ecmascript).
+Did you mean to import Panel?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.js 
+[Client Component Browser]
+    ./src/app/page.js 
+[Server Component]
+
+  Client Component SSR:
+    ./src/app/page.js 
+[Client Component SSR]
+    ./src/app/page.js 
+[Server Component]
+
+
+./src/app/page.js:3:1
+Export PanelGroup doesn't 
+exist in target module
+[0m [90m 1 |[39m 
+[32m'use 
+client'[39m[33m;[39m
+ [90m 2 |[39m 
+[36mimport[39m 
+[33mReact[39m[33m,[39m { 
+useState[33m,[39m 
+useEffect[33m,[39m 
+useRef[33m,[39m 
+useCallback } [36mfrom[39m 
+[32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 
+|[39m [36mimport[39m { 
+[33mPanel[39m[33m,[39m [
+33mPanelGroup[39m[33m,[39m
+ [33mPanelResizeHandle[39m 
+} [36mfrom[39m [32m'react-
+resizable-panels'[39m[33m;
+[39m
+ [90m   |[39m [31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m
+ [90m 4 |[39m 
+[36mimport[39m { 
+buildTrie[33m,[39m generate
+DeletionFrames[33m,[39m gen
+erateSearchFrames[33m,[39m 
+generateInsertFrames } 
+[36mfrom[39m [32m'@/lib/tr
+ieLogic'[39m[33m;[39m
+ [90m 5 |[39m 
+[36mimport[39m 
+[33mTrieVisualizer[39m 
+[36mfrom[39m [32m'@/compon
+ents/TrieVisualizer'[39m[33
+m;[39m
+ [90m 6 |[39m 
+[36mimport[39m 
+[33mCallStack[39m 
+[36mfrom[39m [32m'@/compon
+ents/CallStack'[39m[33m;[3
+9m[0m
+
+The export PanelGroup was 
+not found in module [project]
+/node_modules/react-resizable
+-panels/dist/react-resizable-
+panels.js [app-ssr] 
+(ecmascript).
+Did you mean to import Panel?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.js 
+[Client Component Browser]
+    ./src/app/page.js 
+[Server Component]
+
+  Client Component SSR:
+    ./src/app/page.js 
+[Client Component SSR]
+    ./src/app/page.js 
+[Server Component]
+
+
+./src/app/page.js:3:1
+Export PanelResizeHandle 
+doesn't exist in target 
+module
+[0m [90m 1 |[39m 
+[32m'use 
+client'[39m[33m;[39m
+ [90m 2 |[39m 
+[36mimport[39m 
+[33mReact[39m[33m,[39m { 
+useState[33m,[39m 
+useEffect[33m,[39m 
+useRef[33m,[39m 
+useCallback } [36mfrom[39m 
+[32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 
+|[39m [36mimport[39m { 
+[33mPanel[39m[33m,[39m [
+33mPanelGroup[39m[33m,[39m
+ [33mPanelResizeHandle[39m 
+} [36mfrom[39m [32m'react-
+resizable-panels'[39m[33m;
+[39m
+ [90m   |[39m [31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m
+ [90m 4 |[39m 
+[36mimport[39m { 
+buildTrie[33m,[39m generate
+DeletionFrames[33m,[39m gen
+erateSearchFrames[33m,[39m 
+generateInsertFrames } 
+[36mfrom[39m [32m'@/lib/tr
+ieLogic'[39m[33m;[39m
+ [90m 5 |[39m 
+[36mimport[39m 
+[33mTrieVisualizer[39m 
+[36mfrom[39m [32m'@/compon
+ents/TrieVisualizer'[39m[33
+m;[39m
+ [90m 6 |[39m 
+[36mimport[39m 
+[33mCallStack[39m 
+[36mfrom[39m [32m'@/compon
+ents/CallStack'[39m[33m;[3
+9m[0m
+
+The export PanelResizeHandle 
+was not found in module [proj
+ect]/node_modules/react-resiz
+able-panels/dist/react-resiza
+ble-panels.js [app-client] 
+(ecmascript).
+Did you mean to import Panel?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.js 
+[Client Component Browser]
+    ./src/app/page.js 
+[Server Component]
+
+  Client Component SSR:
+    ./src/app/page.js 
+[Client Component SSR]
+    ./src/app/page.js 
+[Server Component]
+
+
+./src/app/page.js:3:1
+Export PanelResizeHandle 
+doesn't exist in target 
+module
+[0m [90m 1 |[39m 
+[32m'use 
+client'[39m[33m;[39m
+ [90m 2 |[39m 
+[36mimport[39m 
+[33mReact[39m[33m,[39m { 
+useState[33m,[39m 
+useEffect[33m,[39m 
+useRef[33m,[39m 
+useCallback } [36mfrom[39m 
+[32m'react'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 3 
+|[39m [36mimport[39m { 
+[33mPanel[39m[33m,[39m [
+33mPanelGroup[39m[33m,[39m
+ [33mPanelResizeHandle[39m 
+} [36mfrom[39m [32m'react-
+resizable-panels'[39m[33m;
+[39m
+ [90m   |[39m [31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m
+ [90m 4 |[39m 
+[36mimport[39m { 
+buildTrie[33m,[39m generate
+DeletionFrames[33m,[39m gen
+erateSearchFrames[33m,[39m 
+generateInsertFrames } 
+[36mfrom[39m [32m'@/lib/tr
+ieLogic'[39m[33m;[39m
+ [90m 5 |[39m 
+[36mimport[39m 
+[33mTrieVisualizer[39m 
+[36mfrom[39m [32m'@/compon
+ents/TrieVisualizer'[39m[33
+m;[39m
+ [90m 6 |[39m 
+[36mimport[39m 
+[33mCallStack[39m 
+[36mfrom[39m [32m'@/compon
+ents/CallStack'[39m[33m;[3
+9m[0m
+
+The export PanelResizeHandle 
+was not found in module [proj
+ect]/node_modules/react-resiz
+able-panels/dist/react-resiza
+ble-panels.js [app-ssr] 
+(ecmascript).
+Did you mean to import Panel?
+All exports of the module 
+are statically known (It 
+doesn't have dynamic 
+exports). So it's known 
+statically that the 
+requested export doesn't 
+exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.js 
+[Client Component Browser]
+    ./src/app/page.js 
+[Server Component]
+
+  Client Component SSR:
+    ./src/app/page.js 
+[Client Component SSR]
+    ./src/app/page.js 
+[Server Component]
+
+
+    at <unknown> 
+(./src/app/page.js:3:1)
+    at <unknown> 
+(./src/app/page.js:3:1)
+    at <unknown> 
+(./src/app/page.js:3:1)
+    at <unknown> 
+(./src/app/page.js:3:1)
